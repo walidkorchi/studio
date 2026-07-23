@@ -10,4 +10,5 @@ Didn't have quite the time to make an IDE myself out of VSCodium clone and I've 
 
 ## Roadmap
 
-- [ ]
+- [ ] `caelestia/hyprland` ignore zed-browser from transparent windows
+- [ ] `nvim` self-closing jsx tags does not work

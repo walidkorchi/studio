@@ -5,3 +5,6 @@ hl.config({
 })
 
 hl.bind("SUPER + SHIFT + I", hl.dsp.exec_cmd("pkill fuzzel || caelestia emoji -p"))
+
+hl.bind("CTRL + SUPER + ALT + Left", hl.dsp.window.move({ workspace = "-1" }))
+hl.bind("CTRL + SUPER + ALT + Right", hl.dsp.window.move({ workspace = "+1" }))
