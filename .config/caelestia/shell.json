@@ -1,0 +1,47 @@
+{
+    "appearance": {
+        "font": {
+            "family": {
+                "sans": "Noto Sans Mro"
+            }
+        },
+        "transparency": {
+            "base": 0.7824727410267113,
+            "enabled": true,
+            "layers": 0.1993426544240401
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "background": {
+                "enabled": false,
+                "opacity": 0.6939728113718412
+            },
+            "enabled": true,
+            "invertColors": false,
+            "shadow": {
+                "blur": 0.41928023465703973,
+                "opacity": 0.6277216832129964
+            }
+        },
+        "enabled": true,
+        "wallpaperEnabled": true
+    },
+    "border": {
+        "rounding": 21,
+        "thickness": 9
+    },
+    "notifs": {
+        "defaultExpireTimeout": 3000
+    },
+    "services": {
+        "showLyrics": true,
+        "useFahrenheit": false,
+        "useTwelveHourClock": false
+    },
+    "utilities": {
+        "toasts": {
+            "capsLockChanged": false
+        }
+    }
+}
