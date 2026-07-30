@@ -1,0 +1,3 @@
+# Disable Fn swap on Logitech K380 when connected via Bluetooth
+# The parent HID device has kernel name 0005:046D:B342.* (bus:vid:pid)
+ACTION=="add", SUBSYSTEM=="hidraw", KERNELS=="0005:046D:B342.*", TAG+="systemd", ENV{SYSTEMD_WANTS}="k380-fn-swap-off.service"

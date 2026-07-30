@@ -21,8 +21,18 @@ vim.lsp.config.jdtls = {
 }
 
 vim.lsp.config.vtsls = {
-  filetypes = { "typescript", "typescriptreact", "javascript", "javascriptreact", "mdx" },
+  filetypes = { "typescript", "typescriptreact", "javascript", "javascriptreact" },
 }
-vim.lsp.enable({ "html", "cssls", "jdtls", "vtsls", "jsonls" })
+
+vim.lsp.config.mdxlint = {
+  cmd = { vim.fn.expand("~/.npm-global/bin/mdxlint-language-server"), "--stdio" },
+  filetypes = { "mdx" },
+  settings = {
+    mdxlint = {
+      requireConfig = false,
+    },
+  },
+}
+vim.lsp.enable({ "html", "cssls", "jdtls", "vtsls", "jsonls", "vue", "biome", "mdxlint" })
 
 -- read :h vim.lsp.config for changing options of lsp servers 

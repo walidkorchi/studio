@@ -1,0 +1,6 @@
+[Unit]
+Description=Disable Fn swap on Logitech K380
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/k380-fn-swap.py --off
