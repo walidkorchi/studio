@@ -117,7 +117,7 @@ disabled = false
 show_always = false
 
 [directory]
-home_symbol = "🛖"
+home_symbol = "󰋜"
 truncation_length = 2
 truncation_symbol = "□ "
 read_only = " ◈"
@@ -125,7 +125,7 @@ use_os_path_sep = true
 style = "italic blue"
 format = '[$path]($style)[$read_only]($read_only_style)'
 repo_root_style = 'bold blue'
-repo_root_format = '[$before_root_path]($before_repo_root_style)[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) [△](bold bright-blue)'
+repo_root_format = '[$before_root_path]($before_repo_root_style)[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) [](bold bright-blue)'
 
 [cmd_duration]
 min_time = 0
@@ -170,7 +170,7 @@ style = "italic dimmed yellow"
 
 [git_branch]
 format = " [$branch(:$remote_branch)]($style)"
-symbol = "[△](bold italic bright-blue)"
+symbol = "[](bold italic bright-blue)"
 style = "italic bright-blue"
 truncation_symbol = "⋯"
 truncation_length = 11
@@ -209,7 +209,7 @@ symbol = "⨀ "
 style = "bold bright-yellow"
 
 [nodejs]
-format = " [node](italic) [ ($version)](bold bright-green)"
+format = " [node](italic) [󰎙 ($version)](bold bright-green)"
 version_format = "${raw}"
 detect_files = ["package-lock.json", "yarn.lock"]
 detect_folders = ["node_modules"]
