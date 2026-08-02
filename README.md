@@ -10,5 +10,7 @@ Didn't have quite the time to make an IDE myself out of VSCodium clone and I've 
 
 ## Roadmap
 
-- [ ] `caelestia/hyprland` ignore zed-browser from transparent windows
-- [ ] `nvim` self-closing jsx tags does not work
+- [ ] `caelestia/windowrules` ignore zed-browser from transparent windows
+- [ ] `nvim/plugins` self-closing jsx tags does not work
+- [ ] `caelestia/keybinds` add OCRLinux as a keybind to toggle window of selection language
+- [ ] `nvim/plugins` mdx-analyzer is not happy about html comments "<!-- -->" and always marks L1 of file an error message "Cannot process file"
