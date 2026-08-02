@@ -1,0 +1,15 @@
+{
+    "meta": {
+        "name": "Log Activity",
+        "description": "Count the number of keystrokes and minutes spent in front of the computer",
+        "version": "0.1.0"
+    },
+    "dependencies": {
+        "python_modules": ["evdev"],
+        "shell_commands": [],
+        "operating_systems": [],
+        "desktop_environments": [],
+        "resources": []
+    },
+    "settings": []
+}

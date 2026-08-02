@@ -1,0 +1,102 @@
+/*
+ * Safe Eyes - custom theme
+ * Derived from the caelestia Material palette color scheme (teal on dark).
+ * palette: base=0a0f0f primary=9bd0cc surfaceContainerHighest=1d2827
+ *          onSurface=dce8e6 outline=6d7876
+ */
+
+.window_main {
+    background: transparent;
+    border-color: transparent;
+}
+
+/* Break screen backdrop - match the dark teal base instead of pure black */
+.break_screen_root {
+    background: #0a0f0f;
+}
+
+.toolbar {
+    background: #131b1a;
+    border-color: #1d2827;
+    border-radius: 14px;
+}
+
+/* Skip button - teal outline, rounded */
+.btn_skip {
+    color: #9bd0cc;
+    font-size: 10pt;
+    border-radius: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 28px;
+    padding-right: 28px;
+    border-color: #3f4a49;
+    border-width: 1px;
+    background: #0e1514;
+    border-image: none;
+}
+
+.btn_skip:hover {
+    background: #9bd0cc;
+    color: #0a0f0f;
+}
+
+.btn_skip:disabled {
+    color: #3f4a49;
+    border-color: #3f4a49;
+    background: transparent;
+}
+
+/* Postpone button - same language as skip */
+.btn_postpone {
+    color: #9bd0cc;
+    font-size: 10pt;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 28px;
+    padding-right: 28px;
+    border: 1px solid #9bd0cc;
+    background: transparent;
+    border-image: none;
+}
+
+.btn_postpone:hover {
+    background: #9bd0cc;
+    color: #0d4850;
+}
+
+.btn_postpone:disabled {
+    color: #3f4a49;
+    border-color: #3f4a49;
+    background: transparent;
+}
+
+/* Message and countdown text */
+.lbl_message {
+    font-size: 30pt;
+    color: #dce8e6;
+    font-weight: bold;
+}
+
+.lbl_count {
+    font-size: 14pt;
+    color: #9bd0cc;
+}
+
+/* Plugin widgets (health stats, log activity) */
+.lbl_widget {
+    font-size: 9pt;
+    color: #a3b8c0;
+}
+
+.btn_circle {
+    border-radius: 25px;
+}
+
+/* Break screen info bar */
+.info_bar_long_break {
+    background: #0e1514;
+    opacity: 0.92;
+    border-radius: 8px;
+}
