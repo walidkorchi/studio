@@ -41,6 +41,9 @@ return {
       view = {
         adaptive_size = true,
       },
+      filters = {
+        custom = { "^\\.git$" },
+      },
     },
   },
 

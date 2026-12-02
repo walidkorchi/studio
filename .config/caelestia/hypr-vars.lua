@@ -4,5 +4,6 @@ return {
     cursorTheme = "aosp-cursors",
     cursorSize = 24,
     kbResizeWindow = "SUPER + ALT + X",
-    kbToggleWindowFloating = "SUPER + X",
+    kbToggleWindowFloating = "SUPER + W",
+    kbBrowser = "SUPER + B",
 }

@@ -1,33 +1,25 @@
 local options = {
   formatters_by_ft = {
     lua = { "stylua" },
-    javascript = { "biome_organize_imports", "biome_tailwind_sort", "biome" },
-    javascriptreact = { "biome_organize_imports", "biome_tailwind_sort", "biome" },
-    typescript = { "biome_organize_imports", "biome_tailwind_sort", "biome" },
-    typescriptreact = { "biome_organize_imports", "biome_tailwind_sort", "biome" },
+    javascript = { "biome-organize-imports", "biome" },
+    javascriptreact = { "biome-organize-imports", "biome" },
+    typescript = { "biome-organize-imports", "biome" },
+    typescriptreact = { "biome-organize-imports", "biome" },
+    vue = { "biome-organize-imports", "biome" },
     json = { "biome" },
     jsonc = { "biome" },
     css = { "biome" },
     graphql = { "biome" },
   },
 
-  formatters = {
-    biome_organize_imports = {
-      command = "biome",
-      args = { "check", "--write", "--assist-enabled=true", "--formatter-enabled=false", "--linter-enabled=false", "--stdin-file-path", "$FILENAME" },
-      stdin = true,
-    },
-    biome_tailwind_sort = {
-      command = "biome",
-      args = { "check", "--write", "--unsafe", "--only=nursery/useSortedClasses", "--formatter-enabled=false", "--linter-enabled=true", "--assist-enabled=false", "--stdin-file-path", "$FILENAME" },
-      stdin = true,
-    },
-  },
-
-  format_on_save = {
-    timeout_ms = 500,
-    lsp_fallback = true,
-  },
+  format_on_save = function(bufnr)
+    -- Formatters/LSPs escape backslashes and underscores in LaTeX math
+    local skip = { tex = true, plaintex = true, latex = true, markdown = true, mdx = true }
+    if skip[vim.bo[bufnr].filetype] then
+      return nil
+    end
+    return { timeout_ms = 500, lsp_fallback = true }
+  end,
 }
 
 return options
